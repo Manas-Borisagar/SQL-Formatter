@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   Code2,
   Database,
+  ExternalLink,
   GitBranch,
   Layers,
   MoveHorizontal,
@@ -128,6 +129,27 @@ export function OnboardingModals({ step, onNext, onBack, onClose }) {
           <div className="onboarding-body">
             {step === 1 ? (
               <>
+                <a
+                  href="https://sql-formatter.pages.dev/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="live-modal-banner"
+                >
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 9, minWidth: 0 }}>
+                    <span className="coach-pulse-dot" aria-hidden="true" />
+                    <span style={{ fontSize: '0.77rem', fontWeight: 600 }}>
+                      Live on:{' '}
+                      <strong style={{ color: 'var(--accent)', fontFamily: 'var(--font-mono)' }}>
+                        sql-formatter.pages.dev
+                      </strong>
+                    </span>
+                  </span>
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: '0.72rem', fontWeight: 600, color: 'var(--accent)', flexShrink: 0 }}>
+                    <span>Open Live Site</span>
+                    <ExternalLink size={13} />
+                  </span>
+                </a>
+
                 <p style={{ margin: 0, fontSize: '0.8rem', lineHeight: 1.55, color: 'var(--text-secondary)' }}>
                   Most online SQL formatters only re-indent keywords. <strong style={{ color: 'var(--text-primary)' }}>SQL Formatter</strong> is a complete client-side SQL engineering workbench built for clarity, security auditing, visual understanding, and live execution.
                 </p>

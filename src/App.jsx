@@ -581,6 +581,16 @@ export default function App() {
             <span className="brand-name">SQL Formatter</span>
             <span className="brand-credit">Project by Manas Borisagar</span>
           </div>
+          <a
+            href="https://sql-formatter.pages.dev/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="live-top-link"
+            title="This project is live on https://sql-formatter.pages.dev/"
+          >
+            <span className="coach-pulse-dot" aria-hidden="true" />
+            <span>Live: sql-formatter.pages.dev</span>
+          </a>
           <div className="header-status">
             <span className="status-badge">
               <span
