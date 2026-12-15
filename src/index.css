@@ -1,0 +1,181 @@
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Theme 1: Graphite (Subtle Architectural Charcoal — Default) */
+[data-theme='graphite'] {
+  --bg-app: #101114;
+  --bg-elevated: #15171b;
+  --bg-panel: #191c21;
+  --bg-surface: #20242b;
+  --bg-hover: #262b33;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  --text-primary: #eceef2;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+
+  --cta-bg: #f3f4f6;
+  --cta-text: #111317;
+  --accent: #68b5a2;
+  --accent-soft: rgba(104, 181, 162, 0.13);
+  --accent-border: rgba(104, 181, 162, 0.34);
+
+  --ok: #4ead7a;
+  --ok-soft: rgba(78, 173, 122, 0.13);
+  --warn: #d4a14a;
+  --warn-soft: rgba(212, 161, 74, 0.14);
+  --err: #d96b6b;
+  --err-soft: rgba(217, 107, 107, 0.14);
+
+  /* Calm, readable SQL Syntax Palette */
+  --tok-keyword: #79b8ff;
+  --tok-function: #d2a8ff;
+  --tok-type: #7ee787;
+  --tok-string: #a5d6ff;
+  --tok-number: #f0b27a;
+  --tok-boolean: #e29587;
+  --tok-operator: #9ca3af;
+  --tok-param: #e5c07b;
+  --tok-quoted: #dcdcaa;
+  --tok-comment: #6e7681;
+  --tok-ident: #e6edf3;
+  --caret-color: #eceef2;
+  --active-line-bg: rgba(255, 255, 255, 0.035);
+  --selection-bg: rgba(104, 181, 162, 0.22);
+}
+
+/* Theme 2: Espresso (Warm Carbon & Muted Sand) */
+[data-theme='espresso'] {
+  --bg-app: #131110;
+  --bg-elevated: #191614;
+  --bg-panel: #1f1b18;
+  --bg-surface: #28231f;
+  --bg-hover: #312b26;
+  --border-subtle: rgba(245, 235, 220, 0.09);
+  --border-strong: rgba(245, 235, 220, 0.18);
+
+  --text-primary: #f2ede6;
+  --text-secondary: #a89f93;
+  --text-muted: #787066;
+
+  --cta-bg: #e7decb;
+  --cta-text: #171411;
+  --accent: #cfa66b;
+  --accent-soft: rgba(207, 166, 107, 0.14);
+  --accent-border: rgba(207, 166, 107, 0.35);
+
+  --ok: #6fb583;
+  --ok-soft: rgba(111, 181, 131, 0.14);
+  --warn: #d8a24a;
+  --warn-soft: rgba(216, 162, 74, 0.14);
+  --err: #d8706b;
+  --err-soft: rgba(216, 112, 107, 0.14);
+
+  --tok-keyword: #dcb67a;
+  --tok-function: #d48c70;
+  --tok-type: #9ec49f;
+  --tok-string: #b8c98a;
+  --tok-number: #8ab4c9;
+  --tok-boolean: #d68d9b;
+  --tok-operator: #a89f93;
+  --tok-param: #e7c982;
+  --tok-quoted: #e6d3ad;
+  --tok-comment: #787066;
+  --tok-ident: #efe9e0;
+  --caret-color: #cfa66b;
+  --active-line-bg: rgba(207, 166, 107, 0.05);
+  --selection-bg: rgba(207, 166, 107, 0.22);
+}
+
+/* Theme 3: Paper (Clean Editorial Daylight) */
+[data-theme='paper'] {
+  --bg-app: #f5f5f4;
+  --bg-elevated: #ffffff;
+  --bg-panel: #fafaf9;
+  --bg-surface: #efeeec;
+  --bg-hover: #e7e5e4;
+  --border-subtle: rgba(24, 24, 27, 0.09);
+  --border-strong: rgba(24, 24, 27, 0.18);
+
+  --text-primary: #18181b;
+  --text-secondary: #52525b;
+  --text-muted: #71717a;
+
+  --cta-bg: #18181b;
+  --cta-text: #fafafa;
+  --accent: #0f766e;
+  --accent-soft: rgba(15, 118, 110, 0.09);
+  --accent-border: rgba(15, 118, 110, 0.28);
+
+  --ok: #15803d;
+  --ok-soft: rgba(21, 128, 61, 0.1);
+  --warn: #b45309;
+  --warn-soft: rgba(180, 83, 9, 0.1);
+  --err: #b91c1c;
+  --err-soft: rgba(185, 28, 28, 0.1);
+
+  --tok-keyword: #1d4ed8;
+  --tok-function: #7e22ce;
+  --tok-type: #0f766e;
+  --tok-string: #15803d;
+  --tok-number: #c2410c;
+  --tok-boolean: #be185d;
+  --tok-operator: #52525b;
+  --tok-param: #a16207;
+  --tok-quoted: #9a3412;
+  --tok-comment: #71717a;
+  --tok-ident: #18181b;
+  --caret-color: #18181b;
+  --active-line-bg: rgba(24, 24, 27, 0.035);
+  --selection-bg: rgba(15, 118, 110, 0.16);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  font-family: var(--font-sans);
+  background: var(--bg-app);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+button,
+select,
+input,
+textarea {
+  font-family: inherit;
+}
